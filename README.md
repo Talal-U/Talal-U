@@ -41,11 +41,5 @@
 
 ### 📫 Connect
 <p align="left">
-  <a href="mailto:talaluzzam@gmail.com">
-    <img src="https://img.shields.io/badge/Email-talaluzzam%40gmail.com-171515?style=flat-square&logo=gmail&logoColor=white" alt="Email" />
-  </a>
-  &nbsp;&nbsp;&nbsp;
-  <a href="https://talalkhan.ca">
-    <img src="https://img.shields.io/badge/Portfolio-talalkhan.ca-171515?style=flat-square&logo=vercel&logoColor=white" alt="Website" />
-  </a>
+  <a href="mailto:talaluzzam@gmail.com"><img src="https://img.shields.io/badge/Email-talaluzzam%40gmail.com-171515?style=flat-square&logo=gmail&logoColor=white" alt="Email" /></a>&nbsp;&nbsp;&nbsp;<a href="https://talalkhan.ca"><img src="https://img.shields.io/badge/Portfolio-talalkhan.ca-171515?style=flat-square&logo=vercel&logoColor=white" alt="Website" /></a>
 </p>
